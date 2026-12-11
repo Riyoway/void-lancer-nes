@@ -4,6 +4,10 @@
 
 An original open-source vertical shooter for the Nintendo Entertainment System / Famicom.
 
+**Play in your browser:** [English (Original)](https://8bit-hub.satoru.net/run/voidlancer) | [日本語 (非公式翻訳)](https://8bit-hub.satoru.net/run/voidlancer_ja)
+
+Thanks to [satorunet](https://emu.satoru.net/) for hosting both versions and providing the unofficial Japanese translation ([patch and notes](https://git.satoru.net/emu-bit8-game/source/tree/permitted/VoidLancer/)).
+
 ![VOID LANCER title screen](docs/screenshots/title.png)
 
 ![VOID LANCER gameplay preview](docs/screenshots/gameplay.png)
